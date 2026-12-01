@@ -35,3 +35,16 @@ This project demonstrates how Python programming and numerical computing can be 
 
 ## 7. Disclaimer
 This is an educational simulation project and is not intended for actual aircraft operational or maintenance decisions.
+
+## 8. Sensor Data Visualization
+
+The following graphs illustrate the simulated aircraft hydraulic system parameters monitored by the project.
+
+### Hydraulic Pressure
+![Hydraulic Pressure](graphs/hydraulic_pressure.png)
+
+### Hydraulic Temperature
+![Hydraulic Temperature](graphs/hydraulic_temperature.png)
+
+### Hydraulic Fluid Level
+![Hydraulic Fluid Level](graphs/hydraulic_fluid_level.png)
